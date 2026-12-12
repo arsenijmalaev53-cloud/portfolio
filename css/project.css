@@ -1,0 +1,242 @@
+/* ============================================================
+   project.css — стили для project-1.html и project-2.html
+   Подключается ПОСЛЕ base.css
+   ============================================================ */
+
+/* ===== Шапка ===== */
+.header {
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--color-border);
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-text-dark);
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--color-primary);
+}
+
+/* ===== Страница кейса ===== */
+.case {
+  padding: 40px 20px 64px;
+}
+
+.case__back {
+  display: inline-block;
+  margin-bottom: 24px;
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color var(--transition);
+}
+
+.case__back:hover {
+  color: var(--color-primary-dark);
+  text-decoration: underline;
+}
+
+.case__title {
+  margin: 0 0 12px;
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  color: var(--color-text-dark);
+}
+
+.case__lead {
+  margin: 0 0 28px;
+  font-size: 18px;
+  color: var(--color-text-muted);
+  max-width: 720px;
+  line-height: 1.6;
+}
+
+.case__cover {
+  width: 100%;
+  border-radius: var(--radius);
+  margin-bottom: 28px;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ===== Мета-информация ===== */
+.case__meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.case__meta > div {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  box-shadow: var(--shadow-sm);
+}
+
+.case__meta span {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-muted);
+}
+
+.case__meta strong {
+  font-size: 16px;
+  color: var(--color-text-dark);
+}
+
+/* ===== Секции кейса ===== */
+.case__section {
+  margin-bottom: 32px;
+}
+
+.case__section h2 {
+  margin: 0 0 12px;
+  font-size: 24px;
+  color: var(--color-text-dark);
+}
+
+.case__section p {
+  margin: 0 0 12px;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  max-width: 760px;
+}
+
+.case__section ul {
+  margin: 0;
+  padding-left: 20px;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  max-width: 760px;
+}
+
+.case__section li {
+  margin-bottom: 4px;
+}
+
+.case__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* ===== CTA-блок в конце ===== */
+.case__cta {
+  margin-top: 48px;
+  padding: 32px;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-primary);
+  border-radius: var(--radius);
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.case__cta h2 {
+  margin: 0 0 8px;
+  font-size: 24px;
+  color: var(--color-text-dark);
+}
+
+.case__cta p {
+  margin: 0 0 20px;
+  color: var(--color-text-muted);
+}
+
+/* ===== Футер ===== */
+.footer {
+  background-color: #0f172a;
+  color: #94a3b8;
+  border-top: none;
+  padding: 24px 0;
+}
+
+.footer__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.footer p {
+  margin: 0;
+  color: #94a3b8;
+}
+
+.footer a {
+  color: #60a5fa;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* ============================================================
+   Адаптив
+   ============================================================ */
+
+@media (max-width: 768px) {
+  .case {
+    padding: 32px 20px 48px;
+  }
+
+  .case__lead {
+    font-size: 16px;
+  }
+
+  .case__cta {
+    padding: 24px 20px;
+  }
+
+  .header__inner {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .footer__inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .case__links {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .case__links .btn {
+    width: 100%;
+  }
+}

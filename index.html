@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Арсений — вёрстка и разработка сайтов под ключ</title>
+  <meta name="description" content="Адаптивная вёрстка лендингов и сайтов по макетам из Figma и с нуля. Чистый код, понятные сроки, связь в Telegram.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- Open Graph (для Telegram, VK, WhatsApp) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Арсений — вёрстка и разработка сайтов">
+  <meta property="og:description" content="Адаптивные лендинги и вёрстка по Figma. Чистый код и прозрачные сроки.">
+  <!-- <meta property="og:image" content="https://ваш-логин.github.io/ваш-репозиторий/img/og-preview.jpg"> -->
+  <meta property="og:url" content="https://ваш-логин.github.io/ваш-репозиторий/">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Стили -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#hero">Арсений<span>.dev</span></a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="#about">Обо мне</a></li>
+          <li class="nav__item"><a class="nav__link" href="#services">Услуги</a></li>
+          <li class="nav__item"><a class="nav__link" href="#portfolio">Примеры</a></li>
+          <li class="nav__item"><a class="nav__link" href="#process">Этапы</a></li>
+          <li class="nav__item"><a class="nav__link" href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--outline" href="#contacts">Обсудить проект</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Первый экран -->
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <p class="hero__badge">HTML5 · CSS3 · JavaScript · Figma</p>
+        <h1 class="hero__title">
+          Создаю <span>быстрые и адаптивные</span> сайты для бизнеса и экспертов
+        </h1>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#contacts">Обсудить задачу</a>
+          <a class="btn btn--secondary" href="#portfolio">Посмотреть примеры</a>
+        </div>
+
+        <ul class="hero__stats">
+          <li><strong>от 3 дней</strong> — сборка лендинга под ключ</li>
+          <li><strong>100% адаптив</strong> — аккуратный вид на телефонах и ПК</li>
+          <li><strong>На связи</strong> — показываю этапы работы каждый день</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Обо мне -->
+    <section class="about" id="about">
+      <div class="container about__inner">
+        <div class="about__text">
+          <h2 class="section-title">Обо мне</h2>
+          <p>
+            Привет, я Арсений. Верстаю адаптивные сайты по макетам из Figma
+            и собираю понятные посадочные страницы под задачи бизнеса. Пишу аккуратный
+            код с опорой на семантику, доступность и быструю загрузку.
+          </p>
+          <p>
+            Перед сдачей проверяю страницы на смартфонах, планшетах и десктопе.
+            Держу в курсе на каждом шаге — без молчания и сдвигов сроков без предупреждения.
+          </p>
+        </div>
+
+        <ul class="about__stack" aria-label="Технологии">
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript</li>
+          <li>Figma</li>
+          <li>Git</li>
+          <li>БЭМ</li>
+          <li>Адаптив</li>
+          <li>GitHub Pages</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Услуги -->
+    <section class="services" id="services">
+      <div class="container">
+        <h2 class="section-title">Чем я могу помочь</h2>
+        <p class="section-subtitle">
+          Беру лендинги под ключ или подключаюсь к готовому макету и доработкам.
+        </p>
+
+        <div class="services__grid">
+          <article class="service-card">
+            <h3 class="service-card__title">Лендинг под ключ</h3>
+            <p class="service-card__text">
+              Страница под запуск услуги, продукта или рекламы: адаптивная вёрстка,
+              формы заявок, плавные переходы и публикация в сети.
+            </p>
+            <p class="service-card__meta">от 3 дней</p>
+          </article>
+
+          <article class="service-card">
+            <h3 class="service-card__title">Вёрстка по макету Figma</h3>
+            <p class="service-card__text">
+              Точный перенос дизайна из Figma в чистый HTML, CSS и JavaScript
+              с сохранением сеток, шрифтов и состояний кнопок.
+            </p>
+            <p class="service-card__meta">от 2 дней</p>
+          </article>
+
+          <article class="service-card">
+            <h3 class="service-card__title">Адаптив и доработки</h3>
+            <p class="service-card__text">
+              Исправление сбитой вёрстки, настройка мобильной версии, добавление
+              новых секций, окон, аккордеонов и форм обратной связи.
+            </p>
+            <p class="service-card__meta">от 1 дня</p>
+          </article>
+
+          <article class="service-card">
+            <h3 class="service-card__title">Публикация и настройка</h3>
+            <p class="service-card__text">
+              Выкладка сайта на хостинг или GitHub Pages, базовая проверка
+              ссылок, заголовков и корректного отображения в браузерах.
+            </p>
+            <p class="service-card__meta">1 день</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Портфолио -->
+    <section class="portfolio" id="portfolio">
+      <div class="container">
+        <h2 class="section-title">Концепт-примеры</h2>
+        <p class="section-subtitle">
+          Демонстрационные сценарии вёрстки: показываю структуру, сетку и логику страниц.
+          Реальные проекты буду добавлять по мере их появления.
+        </p>
+
+        <div class="portfolio__grid">
+          <article class="project-card">
+            <div class="project-card__thumb project-card__thumb--delivery" aria-hidden="true">
+              <span>Концепт · Доставка</span>
+              <strong>Сервис доставки еды</strong>
+            </div>
+            <h3 class="project-card__title">Лендинг сервиса доставки</h3>
+            <p class="project-card__text">
+              Концепт одностраничника с блоком преимуществ, тарифами и формой расчёта заказа.
+            </p>
+            <a class="project-card__link" href="project-1.html">Открыть описание концепта →</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__thumb project-card__thumb--repair" aria-hidden="true">
+              <span>Концепт · Ремонт</span>
+              <strong>Студия ремонта квартир</strong>
+            </div>
+            <h3 class="project-card__title">Сайт студии ремонта</h3>
+            <p class="project-card__text">
+              Концепт сайта услуг с примерами работ, отзывами клиентов и блоком частых вопросов.
+            </p>
+            <a class="project-card__link" href="project-2.html">Открыть описание концепта →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Этапы работы -->
+    <section class="process" id="process">
+      <div class="container">
+        <h2 class="section-title">Как строится работа</h2>
+
+        <ol class="process__list">
+          <li class="process__item">
+            <h3>1. Обсуждаем задачу</h3>
+            <p>Вы присылаете макет, пример понравившегося сайта или просто описываете цель в пару предложений.</p>
+          </li>
+          <li class="process__item">
+            <h3>2. Фиксируем сроки и цену</h3>
+            <p>Согласовываем состав страниц, сроки сдачи и понятную стоимость до начала работы.</p>
+          </li>
+          <li class="process__item">
+            <h3>3. Верстаю и показываю</h3>
+            <p>Собираю сайт и даю ссылку для проверки — удобно посмотреть и с компьютера, и с телефона.</p>
+          </li>
+          <li class="process__item">
+            <h3>4. Правки и сдача</h3>
+            <p>Вносим согласованные правки и передаю готовые файлы или выкладываю сайт на площадку.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div class="container">
+        <h2 class="section-title">Частые вопросы</h2>
+
+        <div class="faq__list">
+          <details class="faq__item">
+            <summary>Сколько стоит работа?</summary>
+            <p>Итоговая сумма зависит от объёма страниц, сложности анимаций и правок. Напишите задачу — назову ориентир и сроки без лишних накруток.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary>Что нужно, чтобы начать?</summary>
+            <p>Достаточно ссылки на макет в Figma или примера сайта, который нравится. Если готового макета нет — помогу набросать структуру и подобрать референсы.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary>Как вносятся правки?</summary>
+            <p>Работаем по шагам: вы смотрите промежуточный результат и собираете замечания списком, чтобы мы быстро довели всё до нужного вида.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary>Поможете выложить сайт в сеть?</summary>
+            <p>Да, подскажу по размещению и смогу выложить статический сайт на GitHub Pages или другой выбранный хостинг.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary>Как лучше связаться?</summary>
+            <p>Быстрее всего — в Telegram (@fertjdv). Также можно отправить краткое описание задачи через форму ниже или на почту.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты и форма заявки -->
+    <section class="contacts" id="contacts">
+      <div class="container contacts__inner">
+        <div class="contacts__info">
+          <h2 class="section-title">Обсудим ваш проект</h2>
+          <p>
+            Напишите в Telegram или заполните форму — обсудим задачу, сроки
+            и подскажу, с чего лучше начать.
+          </p>
+          <a
+            class="btn btn--secondary"
+            href="https://t.me/fertjdv?text=%D0%94%D0%BE%D0%B1%D1%80%D1%8B%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%2C%20%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B8%D0%B9!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83%20%D0%BF%D0%BE%20%D1%81%D0%B0%D0%B9%D1%82%D1%83."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Написать в Telegram
+          </a>
+
+          <ul class="contacts__list">
+            <li>
+              <strong>Telegram:</strong>
+              <a href="https://t.me/fertjdv" target="_blank" rel="noopener noreferrer">@fertjdv</a>
+            </li>
+            <li>
+              <strong>Email:</strong>
+              <a href="mailto:arstsra@mail.ru">arstsra@mail.ru</a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" action="https://formspree.io/f/ВАШ_ID" method="POST" id="contactForm">
+          <h3>Оставить заявку</h3>
+
+          <label class="contact-form__field">
+            <span>Ваше имя</span>
+            <input type="text" name="name" placeholder="Например, Алексей" required>
+          </label>
+
+          <label class="contact-form__field">
+            <span>Telegram или телефон для связи</span>
+            <input type="text" name="contact" placeholder="@username или +7 900 000-00-00" required>
+          </label>
+
+          <label class="contact-form__field">
+            <span>Кратко о задаче</span>
+            <textarea name="message" rows="4" placeholder="Расскажите о сайте, сроках или прикрепите ссылку на задачу"></textarea>
+          </label>
+
+          <button class="btn btn--primary" type="submit">Отправить заявку</button>
+          <p class="contact-form__status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; 2026 Арсений. Вёрстка и разработка сайтов.</p>
+      <a href="#hero">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/form.js"></script>
+</body>
+</html>
