@@ -3,91 +3,84 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Концепт: Лендинг сервиса доставки — Арсений</title>
-  <meta name="description" content="Концепт адаптивного лендинга для сервиса доставки еды: логика блоков, структура и подход к вёрстке.">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="css/base.css">
+  <title>Кейс: Сервис локальной доставки — Арсений</title>
+  <link rel="stylesheet" href="css/index.css">
   <link rel="stylesheet" href="css/project.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/index.css">
+<link rel="stylesheet" href="css/project.css">
 </head>
 <body>
-
-  <header class="header">
-    <div class="container header__inner">
-      <a class="logo" href="index.html">Арсений<span>.dev</span></a>
-      <a class="btn btn--outline" href="index.html#contacts">Обсудить проект</a>
+  <header class="case-hero">
+    <div class="container">
+      <a class="case-back" href="index.html#portfolio">← Вернуться к примерам на главной</a>
+      <span class="case-hero__meta">Концепт • Лендинг доставки</span>
+      <h1 class="case-hero__title">Сервис локальной доставки еды и готовых наборов</h1>
+      <p class="case-hero__lead">
+        Страница спроектирована так, чтобы человек со смартфона за пару секунд понял, что привозят, сколько стоит доставка и как оформить заказ без звонков.
+      </p>
     </div>
   </header>
 
-  <main class="case container">
+  <main>
+    <section class="case-section">
+    <section class="case-section case-section--alt"> 
+      <div class="container">
+        <div class="case-grid">
+          <article class="case-box">
+            <h2>1. Задача</h2>
+            <p>Избавиться от длинных простыней меню и непонятных условий доставки, из-за которых пользователи уходят до оформления заказа.</p>
+          </article>
 
-    <a class="case__back" href="index.html#portfolio">← Все примеры</a>
+          <article class="case-box">
+            <h2>2. Решение</h2>
+            <p>Сделали чёткий первый экран с выгодой, карточки популярных наборов с понятной ценой, блок зон доставки и короткую форму заказа.</p>
+          </article>
 
-    <h1 class="case__title">Лендинг сервиса доставки</h1>
-    <p class="case__lead">
-      Концепт-проект: одностраничная структура для сервиса доставки еды.
-      Показывает логику блоков, адаптивную сетку и подход к оформлению.
-    </p>
+          <article class="case-box">
+            <h2>3. Что получает заказчик</h2>
+            <p>Аккуратную страницу под рекламу или соцсети, которая одинаково удобно открывается на телефоне и компьютере и легко масштабируется.</p>
+          </article>
+        </div>
 
-    <div class="case__meta">
-      <div>
-        <span>Стек</span>
-        <strong>HTML5, CSS3, JavaScript</strong>
+        <div class="mockup-frame">
+          <div class="mockup-frame__bar">
+            <span class="mockup-frame__dot"></span>
+            <span class="mockup-frame__dot"></span>
+            <span class="mockup-frame__dot"></span>
+            <span class="mockup-frame__url">concept-delivery.example</span>
+          </div>
+          <div class="mockup-frame__body">
+            <strong>Ключевые блоки макета:</strong>
+            <div class="mockup-cards">
+              <div class="mockup-card">
+                <strong>Первый экран</strong>
+                <span>Оффер «Привезём горячим за 45 минут», кнопка быстрого выбора и ключевые гарантии.</span>
+              </div>
+              <div class="mockup-card">
+                <strong>Популярные наборы</strong>
+                <span>Карточки с составом, весом/порциями и ценой без мелкого шрифта.</span>
+              </div>
+              <div class="mockup-card">
+                <strong>Доставка и заявка</strong>
+                <span>Понятные условия по районам и простая форма с мгновенным откликом.</span>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-      <div>
-        <span>Формат</span>
-        <strong>Концепт-кейс</strong>
+    </section>
+
+    <section class="case-cta">
+      <div class="container">
+        <h2>Нужен похожий лендинг под ваш продукт или сервис?</h2>
+        <p>Напишите коротко о задаче — подскажу по объёму работ, срокам и стоимости без сложных терминов.</p>
+        <a class="btn btn--primary" href="index.html#contacts">Обсудить задачу</a>
       </div>
-      <div>
-        <span>Адаптив</span>
-        <strong>320 – 1920px</strong>
-      </div>
-    </div>
-
-    <section class="case__section">
-      <h2>Задача концепта</h2>
-      <p>
-        Продумать понятную подачу сервиса доставки еды на одном экране и в лендинге:
-        показать выгоды, разбить тарифы или варианты меню и подвести пользователя к заявке.
-      </p>
     </section>
-
-    <section class="case__section">
-      <h2>Как устроена структура</h2>
-      <ul>
-        <li>Семантическая разметка и именование классов по БЭМ</li>
-        <li>Адаптивные сетки под узкие экраны, планшеты и десктоп</li>
-        <li>Продуманная иерархия заголовков и кнопок действия</li>
-        <li>Аккуратные состояния наведения и фокуса для интерактивных элементов</li>
-        <li>Внимание к читаемости текста и скорости загрузки страницы</li>
-      </ul>
-    </section>
-
-    <section class="case__section">
-      <h2>Статус работы</h2>
-      <p>
-        Это демонстрационный концепт без реального заказчика. По мере появления
-        коммерческих проектов и отдельных сборок я буду добавлять их в портфолио.
-      </p>
-    </section>
-
-    <section class="case__cta">
-      <h2>Нужен лендинг под вашу задачу?</h2>
-      <p>Опишите цель и примерные сроки — подскажу, как лучше собрать страницу.</p>
-      <a class="btn btn--primary" href="index.html#contacts">Перейти к контактам</a>
-    </section>
-
   </main>
-
-  <footer class="footer">
-    <div class="container footer__inner">
-      <p>&copy; 2026 Арсений. Вёрстка и разработка сайтов.</p>
-      <a href="index.html">На главную ↑</a>
-    </div>
-  </footer>
-
 </body>
 </html>
